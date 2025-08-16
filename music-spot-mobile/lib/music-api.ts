@@ -6,7 +6,8 @@ export const API_BASE_URL = process.env.EXPO_PUBLIC_API_BASE_URL;
 
 // Configure axios instance
 const apiClient = axios.create({
-  baseURL: API_BASE_URL,
+ baseURL: 'https://dab.yeet.su/api',
+  //baseURL: API_BASE_URL,
   timeout: 30000, // 30 second timeout
   headers: {
     'Content-Type': 'application/json',

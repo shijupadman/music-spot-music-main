@@ -3,7 +3,7 @@ import { View, Text, StyleSheet, Image, TouchableOpacity, Linking } from 'react-
 
 const APP_LOGO = require('@/assets/images/adaptive-icon.png'); // Replace with your actual app logo path
 const DAB_LOGO = require('@/assets/images/144.png'); // Replace with your actual app logo path
-const APP_NAME = 'OpenSpot';
+const APP_NAME = 'MusicSpot';
 const CURRENT_VERSION = 'v2.0.3';
 const RELEASES_URL = 'https://github.com/BlackHatDevX/openspot-music-app/releases';
 const GITHUB_REPO_URL = 'https://github.com/BlackHatDevX/openspot-music-app';

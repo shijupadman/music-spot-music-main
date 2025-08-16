@@ -96,7 +96,7 @@ var greeting = getGreeting();
             marginBottom: '32px',
           }}
         >
-          Welcome back to OpenSpot Music
+          Welcome back to MusicSpot Music
         </Typography>
         {/* Quick Actions */}
         <Box sx={{ display: 'flex', gap: '16px', marginBottom: '32px' }}>

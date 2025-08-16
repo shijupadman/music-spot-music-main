@@ -1,23 +1,25 @@
 {
   "expo": {
-    "name": "OpenSpot",
-    "slug": "OpenSpot",
+    "name": "MusicSpot",
+    "slug": "MusicSpot",
     "version": "2.0.3",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "openspot",
+    "scheme": "musicspot",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.devx.openspot",
+      "bundleIdentifier": "com.devx.musicspot",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false,
         "NSAppTransportSecurity": {
           "NSAllowsArbitraryLoads": true
         }
       },
-      "backgroundModes": ["audio"]
+      "backgroundModes": [
+        "audio"
+      ]
     },
     "android": {
       "adaptiveIcon": {
@@ -25,7 +27,7 @@
         "backgroundColor": "#667eea"
       },
       "edgeToEdgeEnabled": true,
-      "package": "com.devx.openspot",
+      "package": "com.devx.musicspot",
       "versionCode": 2,
       "permissions": [
         "INTERNET",
@@ -34,7 +36,9 @@
         "RECORD_AUDIO",
         "MODIFY_AUDIO_SETTINGS",
         "WAKE_LOCK",
-        "FOREGROUND_SERVICE"
+        "FOREGROUND_SERVICE",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
       ]
     },
     "web": {
@@ -72,7 +76,7 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "504a7da3-cce0-4ab0-a5b7-a4348ed50ce8"
+        "projectId": "3a5b1578-eee6-4510-86b0-6d6363600f56"
       }
     }
   }

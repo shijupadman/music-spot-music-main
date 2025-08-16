@@ -43,8 +43,8 @@
     "wait-on": "^7.2.0"
   },
   "build": {
-    "appId": "com.openspot.music",
-    "productName": "OpenSpot Music",
+    "appId": "com.musicspot.music",
+    "productName": "MusicSpot Music",
     "icon": "build/icon.png",
     "directories": {
       "output": "dist"

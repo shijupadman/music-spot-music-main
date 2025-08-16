@@ -76,7 +76,8 @@ export default function HomeScreen() {
         const data = await res.json();
         console.log('Country API response:', data);
         if (data && data.country && COUNTRY_NAMES[data.country]) {
-          setCountry(COUNTRY_NAMES[data.country]);
+          //setCountry(COUNTRY_NAMES[data.country]);
+          setCountry(COUNTRY_NAMES["IN"]);
         } else {
           setCountry('your country');
         }
